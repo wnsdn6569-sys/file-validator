@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN" packages="com.mesim.filevalidator.logging">
+    <Appenders>
+        <ThreadBufferingAppender name="Buffered">
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+        </ThreadBufferingAppender>
+    </Appenders>
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="Buffered"/>
+        </Root>
+    </Loggers>
+</Configuration>
